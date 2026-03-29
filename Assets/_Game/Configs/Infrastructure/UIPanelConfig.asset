@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36fcccb70dcf426fa9da0ee76b6c9c7d, type: 3}
+  m_Name: UIPanelConfig
+  m_EditorClassIdentifier: 
+  PanelEntries:
+  - PanelType: 0
+    PanelPrefab: {fileID: 1358566086285476475, guid: 64eb067a5aba14cdab2a9370b45b4238, type: 3}
+    SceneName: White
+    IsInitiallyOpen: 1
+  - PanelType: 1
+    PanelPrefab: {fileID: -7624185327124688974, guid: 8756853c4f24d46fc983c85a2eacd6cf, type: 3}
+    SceneName: White
+    IsInitiallyOpen: 0
+  - PanelType: 2
+    PanelPrefab: {fileID: 6227864194487783462, guid: 9fb51bc0d31036c488feb9e3610bd3e2, type: 3}
+    SceneName: LevelScene
+    IsInitiallyOpen: 0
+  - PanelType: 1
+    PanelPrefab: {fileID: -7624185327124688974, guid: 8756853c4f24d46fc983c85a2eacd6cf, type: 3}
+    SceneName: LevelScene
+    IsInitiallyOpen: 0
+  - PanelType: 3
+    PanelPrefab: {fileID: 8337703003792017269, guid: 4d6ff4f24dc82421ea7300d57ef9b7f1, type: 3}
+    SceneName: LevelScene
+    IsInitiallyOpen: 0

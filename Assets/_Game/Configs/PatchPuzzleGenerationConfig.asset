@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b22c6f88af74890893eeb7fe7c40679, type: 3}
+  m_Name: PatchPuzzleGenerationConfig
+  m_EditorClassIdentifier: Assembly-CSharp::CodeBase.Gameplay.PatchPuzzle.Configs.PatchPuzzleGenerationConfig
+  _splitIterations4: 8
+  _splitIterations8: 24
+  _splitIterations12: 48
+  _blockedRectChance4: 0.1
+  _blockedRectChance8: 0.18
+  _blockedRectChance12: 0.22
+  _minPatchCount: 3
